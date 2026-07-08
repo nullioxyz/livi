@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lidiana &amp; Vincenzo — Contact</title>
+<meta name="description" content="Contatta Lidiana &amp; Vincenzo per informazioni su stampe, mostre e collaborazioni.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="livi-style.css">
+</head>
+<body>
+
+<!-- ================= NAV ================= -->
+<nav class="site-nav">
+  <div class="site-nav-inner">
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="biografia.html">Lidiana&amp;Vincenzo</a>
+      <a href="work.html">Work</a>
+    </div>
+    <a href="index.html" class="nav-logo"><img src="logo.png" alt="LiVi — Lidiana &amp; Vincenzo"></a>
+    <div class="nav-right">
+      <a href="contact.html" class="btn btn-outline" style="padding:10px 22px;">Contact</a>
+      <button class="nav-burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+
+<!-- ================= FULL-SCREEN CONTACT ================= -->
+<main class="hero">
+  <div class="hero-slide is-active is-gallery">
+    <div class="hero-slide-ambient"><img src="work-list-2.jpg" alt=""></div>
+    <div class="screen-panel">
+      <div class="screen-panel-inner container">
+        <div class="contact-screen-grid">
+
+          <div class="contact-screen-info">
+            <div class="eyebrow">Contact</div>
+            <h1>Contatti</h1>
+            <p>Realizziamo cianotipie su commissione e siamo disponibili per mostre e collaborazioni. Raccontateci la vostra idea.</p>
+            <p>We create cyanotype prints on commission and are open to exhibitions and collaborations. Tell us about your idea.</p>
+          </div>
+
+          <form class="contact-form contact-form-compact">
+            <div class="form-group">
+              <label for="name">Name *</label>
+              <input type="text" id="name" name="name" placeholder="Your Name..." required>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" name="email" placeholder="Your Email Address..." required>
+            </div>
+            <div class="form-group">
+              <label for="message">Message *</label>
+              <textarea id="message" name="message" placeholder="Your Message..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-light">Submit</button>
+            <p class="form-note">Grazie! Il messaggio è stato inviato. / Thank you! Your message has been sent.</p>
+          </form>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<script src="livi-script.js"></script>
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Veduta sulla città — Lidiana &amp; Vincenzo</title>
+<meta name="description" content="Veduta sulla città: dalla fotografia originale alla cianotipia. Lidiana &amp; Vincenzo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="livi-style.css">
+</head>
+<body>
+
+<!-- ================= NAV ================= -->
+<nav class="site-nav">
+  <div class="site-nav-inner">
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="biografia.html">Lidiana&amp;Vincenzo</a>
+      <a href="work.html" class="is-active">Work</a>
+    </div>
+    <a href="index.html" class="nav-logo"><img src="logo.png" alt="LiVi — Lidiana &amp; Vincenzo"></a>
+    <div class="nav-right">
+      <a href="contact.html" class="btn btn-outline" style="padding:10px 22px;">Contact</a>
+      <button class="nav-burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+
+<!-- ================= HERO (project detail — original photo + cyanotype) ================= -->
+<main class="hero">
+
+  <div class="hero-slide is-active" style="background-image:url('work-list-4.jpg');" data-zoom-src="work-list-4.jpg" data-zoom-title="Veduta sulla città — fotografia originale">
+    <div class="hero-content">
+      <div class="hero-content-row">
+        <h1 class="hero-title">Veduta sulla<strong>città</strong></h1>
+        <div class="hero-category">
+          <span class="rule"></span>
+          <span>Fotografia originale · bianco e nero, prima della stampa</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-slide" style="background-image:url('work-list-3.jpg');" data-zoom-src="work-list-3.jpg" data-zoom-title="Veduta sulla città — cianotipia">
+    <div class="hero-content">
+      <div class="hero-content-row">
+        <h1 class="hero-title">Veduta sulla<strong>città</strong></h1>
+        <div class="hero-category">
+          <span class="rule"></span>
+          <span>Cianotipia · stampa a contatto su carta, 2025</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <button class="hero-arrow prev" aria-label="Precedente">
+    <svg width="9" height="15" viewBox="0 0 9 15" fill="none"><path d="M8 1L1 7.5L8 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+  <button class="hero-arrow next" aria-label="Successiva">
+    <svg width="9" height="15" viewBox="0 0 9 15" fill="none"><path d="M1 1L8 7.5L1 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <div class="hero-meta">
+    <div class="hero-counter"><span class="current">01</span> / 02</div>
+    <div class="hero-progress"><span></span></div>
+    <div class="hero-zoom-group">
+      <button class="hero-zoom btn btn-outline" style="padding:12px 20px;">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="zoom-label">Espandi</span>
+      </button>
+      <a href="contact.html" class="btn btn-outline" style="padding:12px 26px;">Contatti</a>
+    </div>
+  </div>
+
+  <div class="hero-dots">
+    <button class="is-active" aria-label="Fotografia originale"></button>
+    <button aria-label="Cianotipia"></button>
+  </div>
+</main>
+
+<!-- ================= LIGHTBOX (light gallery-wall modal) ================= -->
+<div class="lightbox">
+  <button class="lightbox-close" aria-label="Chiudi">&times;</button>
+  <button class="lightbox-nav lightbox-prev" aria-label="Precedente">&#8249;</button>
+  <img src="" alt="">
+  <button class="lightbox-nav lightbox-next" aria-label="Successiva">&#8250;</button>
+  <div class="lightbox-count"></div>
+</div>
+
+<script src="livi-script.js"></script>
+</body>
+</html>

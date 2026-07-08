@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lidiana &amp; Vincenzo — Biografia</title>
+<meta name="description" content="La storia di Lidiana &amp; Vincenzo, due artisti di Como affascinati dalla cianotipia.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="livi-style.css">
+</head>
+<body>
+
+<!-- ================= NAV ================= -->
+<nav class="site-nav">
+  <div class="site-nav-inner">
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="biografia.html" class="is-active">Lidiana&amp;Vincenzo</a>
+      <a href="work.html">Work</a>
+    </div>
+    <a href="index.html" class="nav-logo"><img src="logo.png" alt="LiVi — Lidiana &amp; Vincenzo"></a>
+    <div class="nav-right">
+      <a href="contact.html" class="btn btn-outline" style="padding:10px 22px;">Contact</a>
+      <button class="nav-burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+
+<!-- ================= FULL-SCREEN SLIDER (scroll/swipe to advance, no autoplay) ================= -->
+<main class="hero hero--manual">
+
+  <!-- Slide 1 — Chi siamo (title + text together, first thing visible) -->
+  <div class="hero-slide is-gallery is-active">
+    <div class="hero-slide-ambient"><img src="work-list-6.jpg" alt="" style="object-position:center 22%;"></div>
+    <div class="screen-panel">
+      <div class="screen-panel-inner container-narrow">
+        <div class="eyebrow">Chi siamo · About</div>
+        <h1 class="hero-title" style="font-size:clamp(2rem,4.6vw,3.6rem); margin-bottom:24px;">Lidiana<strong>e Vincenzo</strong></h1>
+        <p class="lede">Siamo due artisti nati a Como nel 1952, ci siamo avvicinati alla fotografia in tarda età e siamo rimasti affascinati dalla cianotipia.</p>
+        <p class="body-copy" style="margin-top:14px; max-width:600px;">We are two artists born in Como in 1952, who approached photography late in life and were fascinated by cyanotype.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Slide 2 — La tecnica (IT/EN toggle) -->
+  <div class="hero-slide is-gallery">
+    <div class="hero-slide-ambient"><img src="work-list-1.jpg" alt=""></div>
+    <div class="screen-panel">
+      <div class="screen-panel-inner container-narrow">
+        <div class="eyebrow">La tecnica</div>
+        <div class="lang-toggle" data-lang-group="bio">
+          <button class="is-active" data-lang="it">Italiano</button>
+          <button data-lang="en">English</button>
+        </div>
+        <div data-lang-panel="bio" data-lang="it" class="lang-panel is-active">
+          <p class="body-copy">La cianotipia è una tecnica fotografica antica, inventata nel 1842 dallo scienziato inglese John Herschel. Si basa sull'uso di sali di ferro fotosensibili che, esposti alla luce ultravioletta, producono un caratteristico colore blu di Prussia. Un supporto assorbente, come carta o tessuto, viene ricoperto con una soluzione di ferrico ammonio citrato e ferricianuro di potassio; dopo l'asciugatura, vi si pongono negativi fotografici o oggetti trasparenti. L'esposizione al sole determina la reazione chimica che genera l'immagine, infine lavata in acqua per rivelare le tonalità blu intense e permanenti.</p>
+          <p class="body-copy" style="margin-top:14px;">Apprezzata sia come stampa artistica sia come pratica didattica, la cianotipia unisce chimica, arte e creatività — oggi scelta da fotografi e artisti visivi per la sua texture materica e il fascino retrò.</p>
+        </div>
+        <div data-lang-panel="bio" data-lang="en" class="lang-panel">
+          <p class="body-copy">Cyanotype is an early photographic printing process, invented in 1842 by English scientist John Herschel. It relies on light-sensitive iron salts that, when exposed to ultraviolet light, produce a distinctive Prussian blue image. An absorbent surface such as paper or fabric is coated with a solution of ferric ammonium citrate and potassium ferricyanide; once dry, negatives or translucent objects are placed on top. Sunlight triggers the chemical reaction that creates the image, later rinsed in water to reveal deep, permanent blue tones.</p>
+          <p class="body-copy" style="margin-top:14px;">Valued both as an artistic technique and an educational practice, cyanotype bridges chemistry, art and creativity — chosen today by photographers and visual artists for its tactile texture and nostalgic charm.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Slide 3 — Il processo -->
+  <div class="hero-slide is-gallery">
+    <div class="hero-slide-ambient"><img src="work-list-4.jpg" alt=""></div>
+    <div class="screen-panel">
+      <div class="screen-panel-inner container">
+        <div class="eyebrow" style="justify-content:center;">Il processo</div>
+        <h2 class="section-title text-center" style="margin-bottom:36px;">Dalla carta al blu di Prussia</h2>
+        <div class="process-strip" style="margin-top:0;">
+          <div class="process-step">
+            <div class="num">01</div>
+            <h4>Sali fotosensibili</h4>
+            <p>Ferrico ammonio citrato e ferricianuro di potassio stesi su carta o tessuto.</p>
+          </div>
+          <div class="process-step">
+            <div class="num">02</div>
+            <h4>Esposizione UV</h4>
+            <p>Negativi o oggetti trasparenti posati sul supporto, esposti al sole.</p>
+          </div>
+          <div class="process-step">
+            <div class="num">03</div>
+            <h4>Reazione chimica</h4>
+            <p>La luce ultravioletta genera l'immagine sul supporto.</p>
+          </div>
+          <div class="process-step">
+            <div class="num">04</div>
+            <h4>Lavaggio in acqua</h4>
+            <p>Il risciacquo rivela le tonalità blu intense e permanenti.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Slide 4 — CTA -->
+  <div class="hero-slide is-gallery">
+    <div class="hero-slide-ambient"><img src="work-list-3.jpg" alt=""></div>
+    <div class="screen-panel" style="align-items:center; justify-content:center; text-align:center;">
+      <div class="screen-panel-inner container-narrow">
+        <div class="eyebrow" style="justify-content:center;">Portfolio</div>
+        <h2 class="section-title">Scopri i nostri lavori</h2>
+        <p class="body-copy" style="max-width:480px; margin:14px auto 34px;">Una selezione di cianotipie stampate a mano, dal paesaggio del lago di Como al dettaglio architettonico.</p>
+        <a href="work.html" class="btn btn-light">Vai al Work / See the work</a>
+      </div>
+    </div>
+  </div>
+
+  <button class="hero-arrow prev" aria-label="Precedente">
+    <svg width="9" height="15" viewBox="0 0 9 15" fill="none"><path d="M8 1L1 7.5L8 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+  <button class="hero-arrow next" aria-label="Successiva">
+    <svg width="9" height="15" viewBox="0 0 9 15" fill="none"><path d="M1 1L8 7.5L1 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <div class="hero-meta">
+    <div class="hero-counter"><span class="current">01</span> / 04</div>
+    <a href="work.html" class="btn btn-outline" style="padding:12px 26px;">Work</a>
+  </div>
+
+  <div class="hero-dots">
+    <button class="is-active" aria-label="Chi siamo"></button>
+    <button aria-label="La tecnica"></button>
+    <button aria-label="Il processo"></button>
+    <button aria-label="Portfolio"></button>
+  </div>
+</main>
+
+<script src="livi-script.js"></script>
+</body>
+</html>
